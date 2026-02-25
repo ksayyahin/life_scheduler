@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+pydantic>=2
+pydantic-settings
+msal
+httpx
+python-dateutil
+pytest
+pytest-mock
+tzdata
